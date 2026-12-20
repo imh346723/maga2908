@@ -71,6 +71,26 @@ nav a:hover{
     transition: all 0.5 linear;
 }
 
+ol{
+    font-size: 24px;
+    margin-left: 60px;
+}
+
+h2{
+    color: #006363;
+    font-size: 64px;
+    margin-left: 60px;
+}
+
+li{
+    margin-bottom: 20px;
+}
+
+footer{
+    padding: 30px;
+    background-color: #5ccccc;
+}
+
 
 
 
